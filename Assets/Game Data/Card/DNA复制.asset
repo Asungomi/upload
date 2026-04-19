@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52f2cb65c7d9e7a4c91f5a552557b780, type: 3}
+  m_Name: "DNA\u590D\u5236"
+  m_EditorClassIdentifier: 
+  cardName: "DNA\u590D\u5236"
+  cardImage: {fileID: 4551253014672879317, guid: b3512eb4073a7e54e9debbf06abee97b, type: 3}
+  cost: 2
+  cardType: 2
+  description: "\u590D\u5236\u624B\u724C\u4E2D\u7684\u4E00\u5F20"
+  effects:
+  - {fileID: 11400000, guid: be5c4ff8a26e48d4da819a87113289eb, type: 2}

@@ -1,0 +1,283 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b200d72ea1180a8488ccc8e316beae95, type: 3}
+  m_Name: MapLayoutSO
+  m_EditorClassIdentifier: 
+  mapRoomDataList:
+  - posX: -9.666667
+    posY: 2
+    colum: 0
+    line: 0
+    roomData: {fileID: 11400000, guid: e9a71f23be27e6142a413c80ce476cf4, type: 2}
+    roomState: 2
+    linkTo:
+    - {x: 1, y: 2}
+  - posX: -9.666667
+    posY: -2
+    colum: 0
+    line: 1
+    roomData: {fileID: 11400000, guid: d7fa770c913ed594098ba3966b01cb04, type: 2}
+    roomState: 2
+    linkTo:
+    - {x: 1, y: 2}
+    - {x: 1, y: 0}
+    - {x: 1, y: 1}
+  - posX: -6.9868517
+    posY: 3
+    colum: 1
+    line: 0
+    roomData: {fileID: 11400000, guid: 6d505007e753f9a4482d4af5abfa8e16, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 2, y: 0}
+  - posX: -7.272991
+    posY: 0
+    colum: 1
+    line: 1
+    roomData: {fileID: 11400000, guid: 6d505007e753f9a4482d4af5abfa8e16, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 2, y: 0}
+  - posX: -7.003094
+    posY: -3
+    colum: 1
+    line: 2
+    roomData: {fileID: 11400000, guid: 6d505007e753f9a4482d4af5abfa8e16, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 2, y: 1}
+  - posX: -4.025838
+    posY: 2
+    colum: 2
+    line: 0
+    roomData: {fileID: 11400000, guid: 6d505007e753f9a4482d4af5abfa8e16, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 3, y: 1}
+  - posX: -4.026127
+    posY: -2
+    colum: 2
+    line: 1
+    roomData: {fileID: 11400000, guid: 606e3ccdaa7a4654994d93285e150c53, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 3, y: 0}
+  - posX: -1.9429109
+    posY: 2
+    colum: 3
+    line: 0
+    roomData: {fileID: 11400000, guid: 606e3ccdaa7a4654994d93285e150c53, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 4, y: 1}
+    - {x: 4, y: 2}
+  - posX: -1.9349278
+    posY: -2
+    colum: 3
+    line: 1
+    roomData: {fileID: 11400000, guid: 654d707857869c245a023369f0cff315, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 4, y: 1}
+    - {x: 4, y: 0}
+  - posX: 0.6728493
+    posY: 3
+    colum: 4
+    line: 0
+    roomData: {fileID: 11400000, guid: 526abb410827d0a4f886e79f1553524e, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 5, y: 0}
+  - posX: 1.3678204
+    posY: 0
+    colum: 4
+    line: 1
+    roomData: {fileID: 11400000, guid: 526abb410827d0a4f886e79f1553524e, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 5, y: 1}
+  - posX: 1.0138083
+    posY: -3
+    colum: 4
+    line: 2
+    roomData: {fileID: 11400000, guid: d7fa770c913ed594098ba3966b01cb04, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 5, y: 1}
+  - posX: 4.0225472
+    posY: 2
+    colum: 5
+    line: 0
+    roomData: {fileID: 11400000, guid: 0fa0646dbcd0d2a4a9329c8aa245cb3d, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 6, y: 0}
+  - posX: 3.6318448
+    posY: -2
+    colum: 5
+    line: 1
+    roomData: {fileID: 11400000, guid: 0fa0646dbcd0d2a4a9329c8aa245cb3d, type: 2}
+    roomState: 0
+    linkTo:
+    - {x: 6, y: 0}
+  - posX: 8.666667
+    posY: 0
+    colum: 6
+    line: 0
+    roomData: {fileID: 11400000, guid: 8282844b9e7b85442a23bb1d06f1bfcf, type: 2}
+    roomState: 0
+    linkTo: []
+  linePositionList:
+  - startPos:
+      x: -9.666667
+      y: 2
+      z: 0
+    endPos:
+      x: -7.003094
+      y: -3
+      z: 0
+  - startPos:
+      x: -9.666667
+      y: -2
+      z: 0
+    endPos:
+      x: -7.003094
+      y: -3
+      z: 0
+  - startPos:
+      x: -6.9868517
+      y: 3
+      z: 0
+    endPos:
+      x: -9.666667
+      y: -2
+      z: 0
+  - startPos:
+      x: -7.272991
+      y: 0
+      z: 0
+    endPos:
+      x: -9.666667
+      y: -2
+      z: 0
+  - startPos:
+      x: -6.9868517
+      y: 3
+      z: 0
+    endPos:
+      x: -4.025838
+      y: 2
+      z: 0
+  - startPos:
+      x: -7.272991
+      y: 0
+      z: 0
+    endPos:
+      x: -4.025838
+      y: 2
+      z: 0
+  - startPos:
+      x: -7.003094
+      y: -3
+      z: 0
+    endPos:
+      x: -4.026127
+      y: -2
+      z: 0
+  - startPos:
+      x: -4.025838
+      y: 2
+      z: 0
+    endPos:
+      x: -1.9349278
+      y: -2
+      z: 0
+  - startPos:
+      x: -4.026127
+      y: -2
+      z: 0
+    endPos:
+      x: -1.9429109
+      y: 2
+      z: 0
+  - startPos:
+      x: -1.9429109
+      y: 2
+      z: 0
+    endPos:
+      x: 1.3678204
+      y: 0
+      z: 0
+  - startPos:
+      x: -1.9349278
+      y: -2
+      z: 0
+    endPos:
+      x: 1.3678204
+      y: 0
+      z: 0
+  - startPos:
+      x: 0.6728493
+      y: 3
+      z: 0
+    endPos:
+      x: -1.9349278
+      y: -2
+      z: 0
+  - startPos:
+      x: 1.0138083
+      y: -3
+      z: 0
+    endPos:
+      x: -1.9429109
+      y: 2
+      z: 0
+  - startPos:
+      x: 0.6728493
+      y: 3
+      z: 0
+    endPos:
+      x: 4.0225472
+      y: 2
+      z: 0
+  - startPos:
+      x: 1.3678204
+      y: 0
+      z: 0
+    endPos:
+      x: 3.6318448
+      y: -2
+      z: 0
+  - startPos:
+      x: 1.0138083
+      y: -3
+      z: 0
+    endPos:
+      x: 3.6318448
+      y: -2
+      z: 0
+  - startPos:
+      x: 4.0225472
+      y: 2
+      z: 0
+    endPos:
+      x: 8.666667
+      y: 0
+      z: 0
+  - startPos:
+      x: 3.6318448
+      y: -2
+      z: 0
+    endPos:
+      x: 8.666667
+      y: 0
+      z: 0

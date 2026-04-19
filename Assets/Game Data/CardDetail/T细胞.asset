@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f65ea1988e1c2db45a706f78799b63f2, type: 3}
+  m_Name: "T\u7EC6\u80DE"
+  m_EditorClassIdentifier: 
+  cardName: "T\u7EC6\u80DE"
+  cardImage: {fileID: -485403469979947062, guid: fd8a211555bc36144b58f1676b2ed33e, type: 3}
+  biologyImage: {fileID: 0}
+  title: "T\u7EC6\u80DE"
+  gameEffect: "\u9020\u62105\u70B9\u4F24\u5BB3\uFF0C\u5BF9\u81EA\u5DF1\u9020\u62101\u70B9\u4F24\u5BB3"
+  biologyKnowledge: "\u751F\u7269\u77E5\u8BC6"

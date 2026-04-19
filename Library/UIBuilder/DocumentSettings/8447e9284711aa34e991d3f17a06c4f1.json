@@ -1,0 +1,30 @@
+{
+    "UxmlGuid": "8447e9284711aa34e991d3f17a06c4f1",
+    "UxmlPath": "Assets/UI/CardTemplate.uxml",
+    "CanvasX": 0,
+    "CanvasY": 0,
+    "CanvasWidth": 222,
+    "CanvasHeight": 310,
+    "MatchGameView": false,
+    "ZoomScale": 1.399999976158142,
+    "PanOffset": {
+        "x": 211.45437622070313,
+        "y": 178.01846313476563
+    },
+    "ColorModeBackgroundOpacity": 1.0,
+    "ImageModeCanvasBackgroundOpacity": 1.0,
+    "CameraModeCanvasBackgroundOpacity": 1.0,
+    "EnableCanvasBackground": false,
+    "CanvasBackgroundMode": 0,
+    "CanvasBackgroundColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+    },
+    "CanvasBackgroundImage": {
+        "instanceID": 0
+    },
+    "CanvasBackgroundImageScaleMode": 1,
+    "CanvasBackgroundCameraName": ""
+}

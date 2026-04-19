@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Card
+  m_EditorClassIdentifier: 
+  m_GroupName: Card
+  m_Data:
+    m_SerializedData: []
+  m_GUID: baa662e8341353549a2cfc3a4613a827
+  m_SerializeEntries:
+  - m_GUID: a16677d2fd57d294abb5c9f2a66fbc9c
+    m_Address: "DNA\u590D\u5236"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 640fa2da03cd60440be5d25a283fb204
+    m_Address: "T\u7EC6\u80DE"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94675380feabfbb459df6cc58d60a862
+    m_Address: "\u5185\u8D28\u7F51"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cebe2ed39979aae439d03dfeb0c099bc
+    m_Address: "\u65E0\u6C27\u547C\u5438"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71694916f54b73a4c9ca165ee4fc6ded
+    m_Address: "\u6709\u6C27\u547C\u5438"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 925afbdcbe12c854da3c249a6032c500
+    m_Address: "\u6838\u7CD6\u4F53"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd9eb8aa71b2fd84da777e1e55966723
+    m_Address: "\u6C34"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fd0aa1c948a0c94085051a4ba15b0d8
+    m_Address: "\u767D\u7EC6\u80DE"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce9f91b69e331f64dab95147aff960ab
+    m_Address: "\u78F7\u8102"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e30c8ba72245554ea801e2b518f9003
+    m_Address: "\u7CD6\u7C7B"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61b913425b01e5c47abe6b5a206e515c
+    m_Address: "\u7EA2\u7EC6\u80DE\u8FD0\u8F93\u6C27\u6C14"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fac69c4abec1854babfcf960bc5825b
+    m_Address: "\u7EBF\u7C92\u4F53"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78bf40f565cf6504bb513ad336e8eaed
+    m_Address: "\u7EC6\u80DE\u6838"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cb36c435d544774bb1f6b6dedc6ec23
+    m_Address: "\u7EC6\u80DE\u819C"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b301a4e24503a9e40932baca425011a1
+    m_Address: "\u8102\u80AA"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c9857bb03d578846b423036baa510c1
+    m_Address: "\u86CB\u767D\u8D28"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0703de99b96e30349b41a0328ba2f82a
+    m_Address: "\u86CB\u767D\u8D28\u8FD0\u8F93"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bbdc274d651c94409fb65883f2c8659
+    m_Address: "\u8F6C\u5F55"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea129fa4404528f4e9456c49a5f94956
+    m_Address: "\u9176"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d489d90cad8698049a381172cafe794c
+    m_Address: "\u9AD8\u5C14\u57FA\u4F53"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 9c0aedb6407e9ad4e91e27877fb1c5a8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 17388fb1a7888b54e89df44c0172589d, type: 2}
+    - {fileID: 11400000, guid: 4b9ebac7d4a98ec4eac9f27f9924f674, type: 2}
